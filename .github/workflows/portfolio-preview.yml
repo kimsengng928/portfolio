@@ -23,8 +23,7 @@ jobs:
       - name: Prepare static website
         run: |
           mkdir -p preview-site
-          cp -a . preview-site/
-          rm -rf preview-site/.git preview-site/.github
+          rsync -a --exclude='/preview-site/' --exclude='/.git/' --exclude='/.github/' ./ preview-site/
           test -f preview-site/index.html
           test -f preview-site/filter_bar.html
           test -f preview-site/assets/css/case-study-unified.css
