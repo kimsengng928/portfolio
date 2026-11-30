@@ -35,8 +35,8 @@
   const onWorkPage = !onAboutPage && !onHomePage
   document.querySelectorAll('.custom-navbar .container-fluid').forEach((container) => {
     container.innerHTML = '<nav class="portfolio-topnav" aria-label="Primary navigation">' +
-      '<a href="index.html" class="portfolio-topnav__link' + (onHomePage && !window.location.hash ? ' is-current' : '') + '">Home</a>' +
-      '<a href="index.html#selected-projects" class="portfolio-topnav__link' + (onWorkPage || (onHomePage && window.location.hash === '#selected-projects') ? ' is-current' : '') + '">The Work</a>' +
+      '<a href="index.html#selected-projects" data-nav="home" class="portfolio-topnav__link' + (onHomePage ? ' is-current' : '') + '">Home</a>' +
+      '<a href="index.html#selected-projects" class="portfolio-topnav__link' + (onWorkPage ? ' is-current' : '') + '">The Work</a>' +
       '<a href="about.html" class="portfolio-topnav__link' + (onAboutPage ? ' is-current' : '') + '">About Me</a>' +
       '</nav>' +
       '<div class="portfolio-topnav__actions">' +
@@ -46,13 +46,12 @@
   })
   // Keep the underline in sync when the user navigates to or away from The Work anchor.
   const syncPrimaryNav = () => {
-    const onProjects = window.location.hash === '#selected-projects'
     document.querySelectorAll('.portfolio-topnav__link').forEach((link) => {
       const destination = link.getAttribute('href')
-      const active = destination === 'index.html#selected-projects'
-        ? (onWorkPage || (onHomePage && onProjects))
-        : destination === 'index.html'
-          ? (onHomePage && !onProjects)
+      const active = link.dataset.nav === 'home'
+        ? onHomePage
+        : destination === 'index.html#selected-projects'
+          ? onWorkPage
           : onAboutPage
       link.classList.toggle('is-current', active)
       if (active) link.setAttribute('aria-current', 'page')
@@ -63,6 +62,10 @@
   window.addEventListener('hashchange', syncPrimaryNav)
   document.querySelectorAll('.portfolio-topnav__link').forEach((link) => {
     link.addEventListener('click', () => {
+      if (onHomePage && link.getAttribute('href') === 'index.html#selected-projects') {
+        syncPrimaryNav()
+        return
+      }
       document.querySelectorAll('.portfolio-topnav__link').forEach((item) => {
         const active = item === link
         item.classList.toggle('is-current', active)
