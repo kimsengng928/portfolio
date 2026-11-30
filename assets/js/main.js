@@ -75,6 +75,13 @@
     })
   })
 
+  // Return from case studies directly to the project gallery.
+  document.querySelectorAll('a[href="index.html"], a[href="./index.html"]').forEach((link) => {
+    if (/\bback to (?:the )?portfolio\b/i.test(link.textContent)) {
+      link.setAttribute('href', 'index.html#selected-projects')
+    }
+  })
+
   const oldExpandedMenu = document.querySelector('#main-navbar')
   if (oldExpandedMenu) oldExpandedMenu.remove()
 
