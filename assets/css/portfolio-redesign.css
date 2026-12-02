@@ -499,8 +499,23 @@ body.case-page .case-content .list-line li {
   color: var(--feed-text);
 }
 
+/* Keep list markers separate from text, including unified case-study layouts. */
+body.case-page .case-content .list-line li,
+body.case-page .case-content > section .list-line li {
+  position: relative;
+  padding-left: 24px;
+}
+
 body.case-page .case-content .list-line li::before {
-  background: var(--feed-accent);
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: calc(5px + .925em);
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #21694d;
+  transform: translateY(-50%);
 }
 
 body.case-page .case-footer-nav {
