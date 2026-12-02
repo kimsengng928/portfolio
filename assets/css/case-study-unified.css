@@ -17,7 +17,11 @@ body.case-page .case-content>section:first-child p{font-size:18px;line-height:1.
 body.case-page .case-content>section .row.align-items-stretch{align-items:center!important;row-gap:32px}
 body.case-page .case-content>section img.img-fluid{border-radius:14px;box-shadow:0 15px 42px rgba(27,51,36,.09);border:1px solid #e3e9e4;width:100%;height:auto}
 body.case-page .case-content>section .row>div:has(>img.img-fluid){align-self:center}
-body.case-page .case-content>section .list-line li{line-height:1.85;padding:5px 0;color:var(--case-muted)}
+/* Native markers reserve their own space and cannot overlap text. */
+body.case-page .case-content>section ul.list-line{list-style:disc outside;padding-inline-start:1.5em}
+body.case-page .case-content>section .list-line li{display:list-item;line-height:1.85;padding:5px 0 5px .25em;color:var(--case-muted)}
+body.case-page .case-content>section .list-line li::before{content:none;display:none}
+body.case-page .case-content>section .list-line li::marker{color:var(--case-green)}
 body.case-page .case-content>section .mb-5{margin-bottom:1.4rem!important}
 body.case-page .case-content>section p:empty{display:none}
 body.case-page .case-content>section .row{--bs-gutter-x:3.5rem}
