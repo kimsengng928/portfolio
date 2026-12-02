@@ -50,6 +50,7 @@
 .about-modern .about-section-heading{max-width:760px;margin-bottom:48px}
 .about-modern h2{font-size:clamp(2.3rem,4vw,4.2rem)!important;line-height:1.14!important;letter-spacing:-.055em!important;font-weight:700!important;color:var(--about-ink)!important}
 .about-modern .about-pillars{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.about-modern .about-pillars--approach{grid-template-columns:repeat(2,minmax(0,1fr))}
 .about-modern .about-pillars article{padding:34px;background:#fff;border:1px solid #e1eae2;border-radius:22px}
 .about-modern .about-number{font-size:13px;font-weight:800;color:var(--about-accent)}
 .about-modern .about-pillars h3,.about-modern .about-expertise h3{font-size:21px!important;letter-spacing:-.03em;margin:24px 0 14px;color:var(--about-ink)!important}
@@ -64,7 +65,7 @@
 .about-modern .about-contact .about-eyebrow{color:#9ed8ae!important}
 .about-modern .about-contact-actions{display:flex;gap:24px;flex-wrap:wrap}
 .about-modern .about-contact-actions a{color:#d4f5dc!important;font-size:17px;font-weight:700;white-space:nowrap}
-@media(max-width:800px){.about-modern .about-hero-grid,.about-modern .about-expertise-grid{grid-template-columns:1fr}.about-modern .about-portrait{max-width:520px}.about-modern .about-pillars{grid-template-columns:1fr}.about-modern .about-contact{align-items:start;flex-direction:column}.about-modern .about-hero{padding-bottom:70px}}
+@media(max-width:800px){.about-modern .about-hero-grid,.about-modern .about-expertise-grid{grid-template-columns:1fr}.about-modern .about-portrait{max-width:520px}.about-modern .about-pillars,.about-modern .about-pillars--approach{grid-template-columns:1fr}.about-modern .about-contact{align-items:start;flex-direction:column}.about-modern .about-hero{padding-bottom:70px}}
 </style>
 </head>
 
@@ -123,17 +124,18 @@
   <section class="about-section">
     <div class="about-container">
       <div class="about-section-heading"><p class="about-eyebrow">How I work</p><h2>Start with the problem. Design for the outcome.</h2></div>
-      <div class="about-pillars">
+      <div class="about-pillars about-pillars--approach">
         <article><span class="about-number">01 /</span><h3>Understand first</h3><p>I use customer interviews, industry research and usability testing to uncover unmet needs, challenge assumptions and identify opportunities worth pursuing.</p></article>
         <article><span class="about-number">02 /</span><h3>Make complexity simple</h3><p>I turn complex workflows and compliance requirements into clear journeys, scalable patterns and accessible interfaces, without losing sight of business needs.</p></article>
         <article><span class="about-number">03 /</span><h3>Design together</h3><p>I bring product, engineering and customers into the design process early, validate ideas and make deliberate trade-offs to deliver useful, feasible solutions.</p></article>
+        <article><span class="about-number">04 /</span><h3>Design for scale</h3><p>I create and maintain design systems that enable consistency, efficiency and scalability, helping design and engineering teams deliver cohesive, accessible product experiences.</p></article>
       </div>
     </div>
   </section>
   <section class="about-section about-soft">
     <div class="about-container about-expertise-grid">
       <div><p class="about-eyebrow">What I bring</p><h2>From discovery to delivery.</h2><p class="about-secondary">I connect strategic thinking with hands-on execution, from framing problems and facilitating workshops to designing reusable components and supporting implementation.</p></div>
-      <div class="about-expertise"><h3>Product &amp; experience design</h3><p>User research · Journey mapping · Interaction design · Wireframing · Prototyping · Usability testing</p><h3>UI &amp; delivery</h3><p>Interface design · Design systems · Accessibility · Responsive design · Developer collaboration · Iterative delivery</p><h3>AI-assisted design</h3><p>Research synthesis · Interview planning · Concept exploration · Rapid prototyping · Accessibility review</p><h3>Creative foundations</h3><p>Visual design · Illustration · Motion &amp; animation</p></div>
+      <div class="about-expertise"><h3>Product &amp; experience design</h3><p>User research · Journey mapping · Interaction design · Wireframing · Prototyping · Usability testing</p><h3>Design systems &amp; scalability</h3><p>Design system creation and maintenance · Reusable components · Design patterns · Component documentation · Design consistency · Accessibility</p><h3>UI &amp; delivery</h3><p>Interface design · Responsive design · Developer collaboration · Iterative delivery</p><h3>AI-assisted design</h3><p>Research synthesis · Interview planning · Concept exploration · Rapid prototyping · Accessibility review</p><h3>Creative foundations</h3><p>Visual design · Illustration · Motion &amp; animation</p></div>
     </div>
   </section>
   <section class="about-section" id="ai-workflow" aria-labelledby="ai-heading">
