@@ -39,7 +39,7 @@
   document.querySelectorAll('.custom-navbar .container-fluid').forEach((container) => {
     container.innerHTML = '<nav class="portfolio-topnav" aria-label="Primary navigation">' +
       '<a href="index.html#selected-projects" data-nav="home" class="portfolio-topnav__link' + (onHomePage ? ' is-current' : '') + '">Home</a>' +
-      '<a href="index.html#selected-projects" class="portfolio-topnav__link' + (onWorkPage ? ' is-current' : '') + '">The Work</a>' +
+      '<a href="all-work.html" class="portfolio-topnav__link' + (onWorkPage ? ' is-current' : '') + '">The Work</a>' +
       '<a href="about.html" class="portfolio-topnav__link' + (onAboutPage ? ' is-current' : '') + '">About Me</a>' +
       '</nav>' +
       '<div class="portfolio-topnav__actions">' +
@@ -65,7 +65,7 @@
       const destination = link.getAttribute('href')
       const active = link.dataset.nav === 'home'
         ? onHomePage
-        : destination === 'index.html#selected-projects'
+        : destination === 'all-work.html'
           ? onWorkPage
           : onAboutPage
       link.classList.toggle('is-current', active)

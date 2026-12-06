@@ -47,6 +47,8 @@
     .scope-stats span{display:block;margin-top:10px;font-size:14px;line-height:1.5;color:#56665e}
     @media(max-width:850px){.scope-stats{grid-template-columns:1fr 1fr}.scope-stats li:nth-child(2){border-right:0;margin-right:0}.scope-stats li:nth-child(-n+2){border-bottom:1px solid #d7e3da}.scope-stats li:nth-child(n+3){padding-top:20px}}
     .shot-card__outcome{flex-basis:100%;margin:2px 0 0;font-size:13px;line-height:1.45;color:#56665e;font-weight:500}
+    .all-work-link{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 16px;margin:-40px 0 clamp(60px,8vw,110px);font-size:15px;color:#56665e}
+    .all-work-link a{color:#1d5942;font-weight:700;font-size:17px;text-decoration:none}.all-work-link a:hover{text-decoration:underline}
     .shot-card--more .shot-card__link{height:100%;background:#eef5ef}
     .shot-card__more{display:flex;flex-direction:column;justify-content:center;gap:12px;aspect-ratio:1/1;padding:clamp(18px,3vw,28px)}
     .shot-card__more .shot-card__title{font-size:clamp(1.4rem,2.4vw,2rem);font-weight:700;letter-spacing:-.05em;color:#172b23;margin:0}
@@ -217,18 +219,25 @@
             </article>
           </div>
           <div class="item web shot-tile col-6 col-md-4 col-lg-3">
-            <article class="shot-card shot-card--more">
-              <a href="earlier-work.html" class="item-wrap shot-card__link">
-                <div class="shot-card__more">
-                  <span class="feed-hero__section-label">More work</span>
-                  <h3 class="shot-card__title">Earlier work</h3>
-                  <p>Subscription portal, plus 18 e-learning, visual design and animation projects.</p>
-                  <span class="shot-card__more-cta">See earlier work <span aria-hidden="true">→</span></span>
+            <article class="shot-card">
+              <a href="subs_portal.html" class="item-wrap shot-card__link">
+                <div class="shot-card__media">
+                  <img class="img-fluid" src="assets/img/subs_portal.png" alt="Subscription management portal with account overview and billing controls." width="800" height="600" loading="lazy" decoding="async">
+                  <div class="shot-card__hover" aria-hidden="true">
+                    <span class="shot-card__hover-title">Subscription portal</span>
+                    <span class="shot-card__hover-type">UX/UI</span>
+                  </div>
+                </div>
+                <div class="shot-card__meta work-info">
+                  <h3 class="shot-card__title">Subscription portal</h3>
+                  <span class="shot-card__badge">UX/UI</span>
+                  <p class="shot-card__outcome">Streamlined business monitoring for stakeholders</p>
                 </div>
               </a>
             </article>
           </div>
         </div>
+        <p class="all-work-link"><a href="all-work.html">See all work <span aria-hidden="true">→</span></a><span>Including client work in learning platforms, interactive, visual and motion design.</span></p>
       </div>
     </section>
   </main>
