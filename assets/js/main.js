@@ -29,6 +29,9 @@
   }
 
 
+  // CV: upload the PDF to this path. Until it exists the link is shown as a placeholder.
+  const CV_URL = 'assets/kimseng-ng-cv.pdf'
+
   // Shared, always-visible navigation; no hidden menu required.
   const onAboutPage = window.location.pathname.endsWith('/about.html')
   const onHomePage = /(?:\/|\/index\.html)$/.test(window.location.pathname)
@@ -36,21 +39,33 @@
   document.querySelectorAll('.custom-navbar .container-fluid').forEach((container) => {
     container.innerHTML = '<nav class="portfolio-topnav" aria-label="Primary navigation">' +
       '<a href="index.html#selected-projects" data-nav="home" class="portfolio-topnav__link' + (onHomePage ? ' is-current' : '') + '">Home</a>' +
-      '<a href="index.html#selected-projects" class="portfolio-topnav__link' + (onWorkPage ? ' is-current' : '') + '">The Work</a>' +
+      '<a href="all-work.html" class="portfolio-topnav__link' + (onWorkPage ? ' is-current' : '') + '">The Work</a>' +
       '<a href="about.html" class="portfolio-topnav__link' + (onAboutPage ? ' is-current' : '') + '">About Me</a>' +
       '</nav>' +
       '<div class="portfolio-topnav__actions">' +
       '<a class="portfolio-topnav__linkedin" href="https://www.linkedin.com/in/kim-seng-ng-047b543/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)"><i class="bi bi-linkedin" aria-hidden="true"></i></a>' +
+      '<a class="portfolio-topnav__cv" href="' + CV_URL + '" target="_blank" rel="noopener">CV <span class="visually-hidden">(PDF, opens in a new tab)</span></a>' +
       '<a class="portfolio-topnav__contact" href="mailto:kimseng.ng@gmail.com">Contact <span aria-hidden="true">↗</span></a>' +
       '</div>'
   })
+  if (window.fetch) {
+    fetch(CV_URL, { method: 'HEAD' }).then((res) => {
+      if (!res.ok) throw new Error('missing')
+    }).catch(() => {
+      document.querySelectorAll('.portfolio-topnav__cv').forEach((link) => {
+        link.classList.add('is-missing')
+        link.setAttribute('title', 'CV not uploaded yet: add ' + CV_URL)
+      })
+    })
+  }
+
   // Keep the underline in sync when the user navigates to or away from The Work anchor.
   const syncPrimaryNav = () => {
     document.querySelectorAll('.portfolio-topnav__link').forEach((link) => {
       const destination = link.getAttribute('href')
       const active = link.dataset.nav === 'home'
         ? onHomePage
-        : destination === 'index.html#selected-projects'
+        : destination === 'all-work.html'
           ? onWorkPage
           : onAboutPage
       link.classList.toggle('is-current', active)
