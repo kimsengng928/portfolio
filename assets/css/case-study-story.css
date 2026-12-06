@@ -17,3 +17,7 @@ html{scroll-behavior:smooth}body.case-page{font-family:'Plus Jakarta Sans',sans-
 @media(max-width:900px){.ts-summary{grid-template-columns:1fr 1fr}.ts-summary>div:nth-child(2){border-right:0}.ts-summary>div:nth-child(-n+2){border-bottom:1px solid #dce5dd}}
 @media(max-width:800px){.ts-gallery{grid-template-columns:1fr}}
 @media(max-width:480px){.ts-summary{grid-template-columns:1fr}.ts-summary>div{border-right:0;border-bottom:1px solid #dce5dd}.ts-summary>div:last-child{border-bottom:0}}
+.ts-hero h1.ts-h1-long{font-size:clamp(2.2rem,4.6vw,4.4rem);line-height:1.1;letter-spacing:-.055em;max-width:1000px}
+.ts-summary--3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:900px){.ts-summary--3{grid-template-columns:1fr}.ts-summary--3>div{border-right:0;border-bottom:1px solid #dce5dd}.ts-summary--3>div:last-child{border-bottom:0}}
+@media(max-width:767px){.ts-hero h1.ts-h1-long{font-size:clamp(1.9rem,8vw,2.5rem)}}
