@@ -40,12 +40,18 @@
     @media(prefers-reduced-motion:reduce){.featured-skills a:hover,.featured-skills a:focus{transform:none}}
     .shot-card__featured{position:absolute;top:10px;left:10px;z-index:2;background:#1d5942;color:#fff;border-radius:999px;padding:5px 10px;font-size:11px;font-weight:700;line-height:1.4;pointer-events:none}
     .shot-card__media{position:relative}
-    .scope-stats{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:0 0 clamp(40px,6vw,76px);padding:0;border-top:1px solid #d7e3da;border-bottom:1px solid #d7e3da}
-    .scope-stats li{padding:24px 24px 24px 0;margin-right:24px;border-right:1px solid #d7e3da}
-    .scope-stats li:last-child{border-right:0;margin-right:0}
+    .scope-stats{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);margin:0 0 clamp(40px,6vw,76px);border-top:1px solid #d7e3da;border-bottom:1px solid #d7e3da}
+    .scope-stats__group{min-width:0;padding-top:20px}
+    .scope-stats__group--career{padding-right:24px;margin-right:24px;border-right:1px solid #d7e3da}
+    .scope-stats__label{display:flex;align-items:center;gap:12px;font-size:11px;letter-spacing:.15em;font-weight:800;color:#23694d;text-transform:uppercase;line-height:1.4}
+    .scope-stats ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(var(--cols,1),minmax(0,1fr))}
+    .scope-stats__group--totara ul{--cols:3}
+    .scope-stats li{padding:16px 24px 24px 0;margin-right:24px;border-right:1px solid #d7e3da}
+    .scope-stats li:last-child{border-right:0;margin-right:0;padding-right:0}
     .scope-stats strong{display:block;font-size:clamp(2.2rem,4vw,3.4rem);font-weight:700;letter-spacing:-.06em;color:#1d5942;line-height:1}
-    .scope-stats span{display:block;margin-top:10px;font-size:14px;line-height:1.5;color:#56665e}
-    @media(max-width:850px){.scope-stats{grid-template-columns:1fr 1fr}.scope-stats li:nth-child(2){border-right:0;margin-right:0}.scope-stats li:nth-child(-n+2){border-bottom:1px solid #d7e3da}.scope-stats li:nth-child(n+3){padding-top:20px}}
+    .scope-stats li span{display:block;margin-top:10px;font-size:14px;line-height:1.5;color:#56665e}
+    @media(max-width:850px){.scope-stats{grid-template-columns:1fr}.scope-stats__group--career{padding-right:0;margin-right:0;border-right:0;border-bottom:1px solid #d7e3da}.scope-stats li{padding-bottom:20px}}
+    @media(max-width:600px){.scope-stats__group--totara ul{--cols:1}.scope-stats li{display:grid;grid-template-columns:96px minmax(0,1fr);align-items:center;gap:16px;padding:14px 0;margin-right:0;border-right:0;border-bottom:1px solid #e6eee8}.scope-stats li:last-child{border-bottom:0}.scope-stats li span{margin-top:0}.scope-stats strong{font-size:2.2rem}}
     .shot-card__outcome{flex-basis:100%;margin:2px 0 0;font-size:13px;line-height:1.45;color:#56665e;font-weight:500}
     .all-work-link{position:relative;z-index:2;display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin:-40px 0 clamp(60px,8vw,110px);font-size:15px;color:#56665e}
     
@@ -99,19 +105,29 @@
           <div class="feed-hero__layout">
             <div class="feed-hero__intro">
               <p class="feed-hero__eyebrow"><span class="feed-hero__dot" aria-hidden="true"></span> Senior UX/UI &amp; Product Designer · New Zealand</p>
-              <h1 id="portfolio-heading" class="feed-hero__title">Making the <em>complex</em> feel simple.</h1>
-              <p class="feed-hero__bio">Kia ora, I'm Kimseng. I simplify complex enterprise workflows and compliance requirements into intuitive, accessible digital experiences — combining human-centred design with AI-assisted ways of working.</p>
+              <h1 id="portfolio-heading" class="feed-hero__title">Beyond the <em>interface</em>.</h1>
+              <p class="feed-hero__bio">Kia ora, I'm Kimseng. I bring 15+ years of experience in product, UX/UI and visual design, combining customer insight, business needs and technology to solve complex problems. I use AI to explore possibilities, test ideas and bring concepts to life faster.</p>
               <div class="feed-hero__actions"><a class="feed-hero__primary" href="#selected-projects">Explore selected work <span aria-hidden="true">↘</span></a><a class="feed-hero__secondary" href="about.html">A little about me <span aria-hidden="true">↗</span></a></div>
             </div>
             <aside class="feed-hero__aside" aria-label="My approach"><span class="feed-hero__aside-label">WHAT I BRING TO THE TABLE</span><p>Research-led thinking.<br>Enterprise product design.<br>Scalable design systems.<br>AI-assisted workflows.<br>Collaborative problem-solving.</p><span class="feed-hero__aside-foot">15+ years across product, UX/UI and visual design</span><a class="feed-hero__secondary" style="display:inline-block;margin-top:18px" href="about.html#ai-workflow">How I use AI in design <span aria-hidden="true">↗</span></a></aside>
           </div>
 
-          <ul class="scope-stats" aria-label="Scope of my work">
-            <li><strong>15+</strong><span>years across product, UX/UI and visual design</span></li>
-            <li><strong>21M+</strong><span>users of the Totara products I design for</span></li>
-            <li><strong>75+</strong><span>global partners delivering those products</span></li>
-            <li><strong>3</strong><span>products: Learn, Perform and Engage</span></li>
-          </ul>
+          <div class="scope-stats" role="group" aria-label="Scope of my work">
+            <div class="scope-stats__group scope-stats__group--career">
+              <span class="scope-stats__label" id="stats-career">Career</span>
+              <ul aria-labelledby="stats-career">
+                <li><strong>15+</strong><span>years across product, UX/UI and visual design</span></li>
+              </ul>
+            </div>
+            <div class="scope-stats__group scope-stats__group--totara">
+              <span class="scope-stats__label" id="stats-totara">At Totara</span>
+              <ul aria-labelledby="stats-totara">
+                <li><strong>21M+</strong><span>users of the Totara products I design for</span></li>
+                <li><strong>75+</strong><span>global partners delivering those products</span></li>
+                <li><strong>3</strong><span>products I design across: Learn, Perform and Engage</span></li>
+              </ul>
+            </div>
+          </div>
           <section class="featured-skills" aria-labelledby="featured-skills-heading">
             <div>
               <span class="feed-hero__section-label">Featured case study · Totara Skills</span>
