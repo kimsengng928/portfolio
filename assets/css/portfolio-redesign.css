@@ -601,8 +601,3 @@ body.case-page .case-footer-nav [align="right"] {
 @media(max-width:575px){.feed-header .custom-navbar .container-fluid{gap:9px}.portfolio-topnav{gap:12px}.portfolio-topnav__link{font-size:.78rem}.portfolio-topnav__actions{gap:10px}.portfolio-topnav__contact{font-size:.78rem;padding:8px 10px}.portfolio-topnav__linkedin{font-size:1rem}}
 @media(max-width:375px){.portfolio-topnav{gap:9px}.portfolio-topnav__link{font-size:.73rem}.portfolio-topnav__linkedin{display:none}.portfolio-topnav__contact{padding:7px 9px}}
 
-/* CV link beside Contact */
-.portfolio-topnav__cv{display:inline-flex;align-items:center;padding:9px 15px;border-radius:999px;border:1.5px solid #193f30;color:#193f30!important;font-size:.88rem;font-weight:650;text-decoration:none;white-space:nowrap}
-.portfolio-topnav__cv:hover{background:#eef5ef}
-.portfolio-topnav__cv.is-missing{border-style:dashed;border-color:#c79a00;background:#fff3c4;color:#5c4400!important}
-@media(max-width:575px){.portfolio-topnav__cv{font-size:.78rem;padding:7px 9px}}
