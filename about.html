@@ -67,6 +67,15 @@
 .about-modern .about-expertise-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,8vw,130px)}
 .about-modern .about-expertise h3:first-child{margin-top:0}
 .about-modern .about-expertise h3:not(:first-child){padding-top:25px;border-top:1px solid #cdded1}
+.about-modern .about-quotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.about-modern .about-quote{display:flex;flex-direction:column;justify-content:space-between;gap:22px;margin:0;padding:28px;background:#fff;border:1px solid #e1eae2;border-radius:22px}
+.about-modern .about-quote blockquote{margin:0;position:relative;padding-top:30px}
+.about-modern .about-quote blockquote::before{content:"\201C";position:absolute;top:-14px;left:-4px;font-size:60px;line-height:1;font-weight:700;color:var(--about-accent);opacity:.35}
+.about-modern .about-quote blockquote p{font-size:16px;line-height:1.65;color:var(--about-ink);margin:0}
+.about-modern .about-quote figcaption{padding-top:16px;border-top:1px solid #e1eae2;font-size:13.5px;line-height:1.5;color:var(--about-muted)}
+.about-modern .about-quote figcaption strong{display:block;font-size:15px;color:var(--about-ink)}
+.about-modern .about-quotes-foot{margin-top:32px}
+@media(max-width:1000px){.about-modern .about-quotes{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){.about-modern .about-quotes{grid-template-columns:1fr}}
 .about-modern .about-contact-section{background:#18352a;color:#fff;padding:80px 0}
 .about-modern .about-contact{display:flex;justify-content:space-between;align-items:end;gap:30px}
 .about-modern .about-contact h2,.about-modern .about-contact p{color:#fff!important}
@@ -136,7 +145,7 @@
         <article><span class="about-number">01 /</span><h3>Understand first</h3><p>I use customer interviews, industry research and usability testing to uncover unmet needs, challenge assumptions and identify opportunities worth pursuing.</p></article>
         <article><span class="about-number">02 /</span><h3>Make complexity simple</h3><p>I turn complex workflows and compliance requirements into clear journeys, scalable patterns and accessible interfaces, without losing sight of business needs.</p></article>
         <article><span class="about-number">03 /</span><h3>Design together</h3><p>I bring product, engineering and customers into the design process early, validate ideas and make deliberate trade-offs to deliver useful, feasible solutions.</p></article>
-        <article><span class="about-number">04 /</span><h3>Design for scale</h3><p>I create and maintain design systems that enable consistency, efficiency and scalability, helping design and engineering teams deliver cohesive, accessible product experiences.</p></article>
+        <article><span class="about-number">04 /</span><h3>Design for scale</h3><p>I create and maintain design systems that enable consistency, efficiency and scalability, helping designers, engineers and partners deliver cohesive, accessible product experiences.</p></article>
       </div>
     </div>
   </section>
@@ -165,6 +174,20 @@
         <article><span class="about-number">8+ hours estimated savings</span><h3>Programmes and Certifications</h3><p>Redesigned a complex learning and compliance workflow. Partners estimated the new experience would save at least eight hours in customisation.</p><a class="about-text-link" href="programmes_certs.html">Read case study ↗</a></article>
         <article><span class="about-number">64% time saved</span><h3>Filter bar component</h3><p>Helped employees find activities more efficiently through a scalable filtering experience.</p><a class="about-text-link" href="filter_bar.html">Read case study ↗</a></article>
       </div>
+    </div>
+  </section>
+  <section class="about-section" aria-labelledby="quotes-heading">
+    <div class="about-container">
+      <div class="about-section-heading"><p class="about-eyebrow">Kind words</p><h2 id="quotes-heading">What colleagues say.</h2></div>
+      <div class="about-quotes">
+        <figure class="about-quote"><blockquote><p>Kim Seng does not wait for requirements. He helps shape them. &hellip; His early thinking regularly influenced how we scoped and prioritised the work.</p></blockquote><figcaption><strong>Fei Gao</strong>Product Manager, Totara</figcaption></figure>
+        <figure class="about-quote"><blockquote><p>Our product was full of complex business logic &hellip; yet Kim Seng had a real gift for turning that complexity into clean, intuitive experiences.</p></blockquote><figcaption><strong>Kevin Hottinger</strong>Development Lead, Totara</figcaption></figure>
+        <figure class="about-quote"><blockquote><p>Engineers say his work is excellent and praise him for spotting cases they hadn&rsquo;t considered and proposing a way forward.</p></blockquote><figcaption><strong>Justin Blass</strong>Head of Delivery, Totara</figcaption></figure>
+        <figure class="about-quote"><blockquote><p>Kim excels at striking the ideal balance between business objectives and user satisfaction &hellip; He is a truly dependable product designer with an expanding AI skill set.</p></blockquote><figcaption><strong>Paul Clarke</strong>Head of Experience Design, Totara</figcaption></figure>
+        <figure class="about-quote"><blockquote><p>[He] was one of the key people behind establishing our first design system, collaborating outside the design team with engineering and product resources.</p></blockquote><figcaption><strong>Bob Medcalf</strong>Former Director of UX Services, Totara</figcaption></figure>
+        <figure class="about-quote"><blockquote><p>He &hellip; delivers the work that not only solves the requirements, but is confirmed every time by tech leads as technically achievable and just visually very appealing.</p></blockquote><figcaption><strong>Daryna Shapkina</strong>Worked closely with Kim Seng on shared projects</figcaption></figure>
+      </div>
+      <p class="about-quotes-foot"><a class="about-text-link" href="https://www.linkedin.com/in/kim-seng-ng-047b543/details/recommendations/" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin" aria-hidden="true"></i> Read all recommendations on LinkedIn &#8599;</a></p>
     </div>
   </section>
   <section class="about-contact-section"><div class="about-container about-contact"><div><p class="about-eyebrow">Let's connect</p><h2>Have a product challenge worth solving?</h2><p>I'm open to senior product design and UX/UI opportunities where I can help teams solve complex problems and build meaningful, accessible products. I'm open to relocation, as well as hybrid and remote opportunities.</p></div><div class="about-contact-actions"><a href="mailto:kimseng.ng@gmail.com">Email me ↗</a><a href="https://www.linkedin.com/in/kim-seng-ng-047b543/" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin" aria-hidden="true"></i> LinkedIn ↗</a></div></div></section>
