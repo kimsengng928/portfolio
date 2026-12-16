@@ -53,7 +53,13 @@
     @media(max-width:850px){.scope-stats{grid-template-columns:1fr}.scope-stats__group--career{padding-right:0;margin-right:0;border-right:0;border-bottom:1px solid #d7e3da}.scope-stats li{padding-bottom:20px}}
     @media(max-width:600px){.scope-stats__group--totara ul{--cols:1}.scope-stats li{display:grid;grid-template-columns:96px minmax(0,1fr);align-items:center;gap:16px;padding:14px 0;margin-right:0;border-right:0;border-bottom:1px solid #e6eee8}.scope-stats li:last-child{border-bottom:0}.scope-stats li span{margin-top:0}.scope-stats strong{font-size:2.2rem}}
     .shot-card__outcome{flex-basis:100%;margin:2px 0 0;font-size:13px;line-height:1.45;color:#56665e;font-weight:500}
-    .all-work-link{position:relative;z-index:2;display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin:-40px 0 clamp(60px,8vw,110px);font-size:15px;color:#56665e}
+    .home-quote{margin:clamp(10px,3vw,30px) 0 clamp(60px,8vw,110px);padding:clamp(28px,4vw,56px);background:#eef5ef;border:1px solid #d7e3da;border-radius:24px}
+    .home-quote blockquote{margin:0}
+    .home-quote blockquote p{font-size:clamp(1.35rem,2.4vw,2rem);line-height:1.4;font-weight:600;letter-spacing:-.02em;color:#1d3a2e;margin:0 0 22px;max-width:900px}
+    .home-quote blockquote p::before{content:"\201C";color:#23694d}.home-quote blockquote p::after{content:"\201D";color:#23694d}
+    .home-quote figcaption{font-size:15px;color:#56665e}.home-quote figcaption strong{color:#1d3a2e}
+    .home-quote a{color:#23694d;font-weight:700;margin-left:10px;white-space:nowrap}
+    .all-work-link{position:relative;z-index:2;display:flex;flex-wrap:wrap;align-items:center;gap:12px 18px;margin:-40px 0 clamp(30px,4vw,50px);font-size:15px;color:#56665e}
     
     .shot-card--more .shot-card__link{height:100%;background:#eef5ef}
     .shot-card__more{display:flex;flex-direction:column;justify-content:center;gap:12px;aspect-ratio:1/1;padding:clamp(18px,3vw,28px)}
@@ -272,6 +278,10 @@
           </div>
         </div>
         <div class="all-work-link"><a class="feed-hero__primary" href="all-work.html">See all work <span aria-hidden="true">→</span></a><span>Including client projects from my previous roles: learning platforms, interactive, visual and motion design.</span></div>
+        <figure class="home-quote" aria-label="Recommendation">
+          <blockquote><p>Whenever product managers talked about designers, Kim Seng was the one we all wanted on our team.</p></blockquote>
+          <figcaption><strong>Fei Gao</strong>, Product Manager, Totara <a href="about.html#quotes-heading">More kind words &#8599;</a></figcaption>
+        </figure>
       </div>
     </section>
   </main>
