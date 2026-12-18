@@ -48,8 +48,8 @@
 .about-modern h1 span{color:var(--about-accent)}
 .about-modern .about-lead{font-size:clamp(1.35rem,2.2vw,1.9rem);font-weight:600;line-height:1.45;color:var(--about-ink);margin-bottom:26px}
 .about-modern .about-intro>p:not(.about-eyebrow):not(.about-lead){font-size:16px;line-height:1.85;color:var(--about-muted);max-width:650px}
-.about-modern .about-portrait{margin:0}.about-modern .about-portrait img{width:100%;height:auto;display:block;border-radius:28px;box-shadow:0 25px 70px #1c3e2b20}
-.about-modern .about-portrait figcaption{font-size:13px;color:var(--about-muted);margin-top:16px}
+.about-modern .about-portrait{margin:0;justify-self:center;text-align:center}.about-modern .about-portrait img{width:clamp(200px,22vw,300px);height:auto;aspect-ratio:1/1;object-fit:cover;object-position:50% 38%;display:block;margin:0 auto;border-radius:50%;border:6px solid #fff;box-shadow:0 0 0 2px #21694d33,0 25px 60px #1c3e2b22}
+.about-modern .about-portrait figcaption{font-size:13px;color:var(--about-muted);margin-top:18px}
 .about-modern .about-actions{display:flex;flex-wrap:wrap;align-items:center;gap:26px;margin-top:34px}
 .about-modern .about-button{display:inline-flex;gap:20px;align-items:center;background:var(--about-accent);color:#fff!important;padding:16px 22px;border-radius:100px;font-weight:700;text-decoration:none}
 .about-modern .about-button:hover{background:#154e37;text-decoration:none}
@@ -82,7 +82,7 @@
 .about-modern .about-contact .about-eyebrow{color:#9ed8ae!important}
 .about-modern .about-contact-actions{display:flex;gap:24px;flex-wrap:wrap}
 .about-modern .about-contact-actions a{color:#d4f5dc!important;font-size:17px;font-weight:700;white-space:nowrap}
-@media(max-width:800px){.about-modern .about-hero-grid,.about-modern .about-expertise-grid{grid-template-columns:1fr}.about-modern .about-portrait{max-width:520px}.about-modern .about-pillars,.about-modern .about-pillars--approach{grid-template-columns:1fr}.about-modern .about-contact{align-items:start;flex-direction:column}.about-modern .about-hero{padding-bottom:70px}}
+@media(max-width:800px){.about-modern .about-hero-grid,.about-modern .about-expertise-grid{grid-template-columns:1fr}.about-modern .about-portrait{justify-self:start;text-align:left}.about-modern .about-portrait img{width:180px;margin:0}.about-modern .about-pillars,.about-modern .about-pillars--approach{grid-template-columns:1fr}.about-modern .about-contact{align-items:start;flex-direction:column}.about-modern .about-hero{padding-bottom:70px}}
 </style>
 </head>
 
