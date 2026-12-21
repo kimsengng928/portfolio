@@ -30,7 +30,8 @@
 
 
   // Shared, always-visible navigation; no hidden menu required.
-  const onAboutPage = window.location.pathname.endsWith('/about.html')
+  // Paintings lives under About, so it keeps About Me highlighted.
+  const onAboutPage = /\/(?:about|paintings)\.html$/.test(window.location.pathname)
   const onHomePage = /(?:\/|\/index\.html)$/.test(window.location.pathname)
   const onWorkPage = !onAboutPage && !onHomePage
   document.querySelectorAll('.custom-navbar .container-fluid').forEach((container) => {
