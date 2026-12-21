@@ -87,13 +87,11 @@
 .paint-back{display:inline-block;margin-bottom:28px}
 .paint-hero h1{font-size:clamp(3rem,6vw,6rem)}
 .paint-hero .about-lead{max-width:760px}
-.paint-group{padding-bottom:clamp(50px,6vw,90px)}
-.paint-group-title{font-size:clamp(1.6rem,2.4vw,2.2rem)!important;margin:0 0 28px!important}
+.paint-gallery{padding-bottom:clamp(75px,9vw,130px)}
 .paint-grid{columns:3;column-gap:clamp(18px,2.5vw,32px)}
 .paint-item{margin:0 0 clamp(22px,3vw,36px);break-inside:avoid}
 .paint-frame{display:block;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 10px 30px #1c3e2b14}
-.paint-frame img{width:100%;height:auto;display:block;transition:transform .4s ease}
-a.paint-frame:hover img,a.paint-frame:focus-visible img{transform:scale(1.03)}
+.paint-frame img{width:100%;height:auto;display:block}
 .paint-item figcaption{padding-top:12px}
 .paint-item figcaption strong{display:block;font-size:16px;letter-spacing:-.02em;color:var(--about-ink)}
 .paint-item figcaption span{font-size:14px;color:var(--about-muted)}
@@ -150,89 +148,72 @@ a.paint-frame:hover img,a.paint-frame:focus-visible img{transform:scale(1.03)}
       <p class="about-lead">Painting keeps my eye for colour, composition and detail sharp, and that carries straight into my design work.</p>
     </div>
   </section>
-  <section class="paint-group" aria-labelledby="g-pain">
-    <div class="about-container">
-      <h2 class="paint-group-title" id="g-pain">Paintings</h2>
-      <div class="paint-grid">
+  <section aria-label="Paintings and drawings">
+    <div class="about-container paint-grid paint-gallery">
         <figure class="paint-item">
-          <a class="paint-frame" href="assets/img/paintings/tui.jpg"><img src="assets/img/paintings/tui.jpg" alt="Tūī" width="554" height="564" loading="lazy" decoding="async"></a>
-          <figcaption><strong>Tūī</strong></figcaption>
+          <div class="paint-frame"><img src="assets/img/paintings/tui.jpg" alt="Tūī" width="554" height="564" loading="lazy" decoding="async"></div>
+          <figcaption><strong>Tūī</strong><span>Acrylic</span></figcaption>
         </figure>
         <figure class="paint-item">
-          <a class="paint-frame" href="assets/img/paintings/niece.jpg"><img src="assets/img/paintings/niece.jpg" alt="My niece" width="367" height="368" loading="lazy" decoding="async"></a>
-          <figcaption><strong>My niece</strong><span>2009</span></figcaption>
+          <div class="paint-frame"><img src="assets/img/paintings/sketch.jpg" alt="Figure study I" width="430" height="640" loading="lazy" decoding="async"></div>
+          <figcaption><strong>Figure study I</strong><span>Pencil</span></figcaption>
         </figure>
         <figure class="paint-item">
-          <a class="paint-frame" href="assets/img/paintings/taranaki.jpg"><img src="assets/img/paintings/taranaki.jpg" alt="Te Henui, Taranaki" width="604" height="468" loading="lazy" decoding="async"></a>
-          <figcaption><strong>Te Henui, Taranaki</strong><span>2009</span></figcaption>
+          <div class="paint-frame"><img src="assets/img/paintings/niece.jpg" alt="My niece" width="367" height="368" loading="lazy" decoding="async"></div>
+          <figcaption><strong>My niece</strong><span>Acrylic</span></figcaption>
         </figure>
         <figure class="paint-item">
-          <a class="paint-frame" href="assets/img/paintings/horse.jpg"><img src="assets/img/paintings/horse.jpg" alt="Horse at the fence" width="406" height="539" loading="lazy" decoding="async"></a>
-          <figcaption><strong>Horse at the fence</strong></figcaption>
+          <div class="paint-frame"><img src="assets/img/paintings/taranaki.jpg" alt="Te Henui, Taranaki" width="604" height="468" loading="lazy" decoding="async"></div>
+          <figcaption><strong>Te Henui, Taranaki</strong><span>Acrylic</span></figcaption>
         </figure>
         <figure class="paint-item">
-          <a class="paint-frame" href="assets/img/paintings/kid.jpg"><img src="assets/img/paintings/kid.jpg" alt="First steps" width="442" height="444" loading="lazy" decoding="async"></a>
-          <figcaption><strong>First steps</strong><span>2009</span></figcaption>
+          <div class="paint-frame"><img src="assets/img/paintings/monkey.jpg" alt="Gibbon on a branch" width="720" height="960" loading="lazy" decoding="async"></div>
+          <figcaption><strong>Gibbon on a branch</strong><span>Chinese ink</span></figcaption>
         </figure>
         <figure class="paint-item">
-          <a class="paint-frame" href="assets/img/paintings/lotus.jpg"><img src="assets/img/paintings/lotus.jpg" alt="Lotus" width="566" height="401" loading="lazy" decoding="async"></a>
-          <figcaption><strong>Lotus</strong></figcaption>
+          <div class="paint-frame"><img src="assets/img/paintings/horse.jpg" alt="Horse at the fence" width="406" height="539" loading="lazy" decoding="async"></div>
+          <figcaption><strong>Horse at the fence</strong><span>Acrylic</span></figcaption>
         </figure>
         <figure class="paint-item">
-          <a class="paint-frame" href="assets/img/paintings/girl.jpg"><img src="assets/img/paintings/girl.jpg" alt="Girl in white" width="420" height="416" loading="lazy" decoding="async"></a>
-          <figcaption><strong>Girl in white</strong><span>2009</span></figcaption>
+          <div class="paint-frame"><img src="assets/img/paintings/kid.jpg" alt="First steps" width="442" height="444" loading="lazy" decoding="async"></div>
+          <figcaption><strong>First steps</strong><span>Acrylic</span></figcaption>
         </figure>
         <figure class="paint-item">
-          <a class="paint-frame" href="assets/img/paintings/poodle.jpg"><img src="assets/img/paintings/poodle.jpg" alt="Poodle" width="544" height="418" loading="lazy" decoding="async"></a>
-          <figcaption><strong>Poodle</strong><span>2009</span></figcaption>
+          <div class="paint-frame"><img src="assets/img/paintings/sketch2.jpg" alt="Figure study II" width="428" height="640" loading="lazy" decoding="async"></div>
+          <figcaption><strong>Figure study II</strong><span>Pencil</span></figcaption>
         </figure>
         <figure class="paint-item">
-          <a class="paint-frame" href="assets/img/paintings/newplymouth.jpg"><img src="assets/img/paintings/newplymouth.jpg" alt="River, New Plymouth" width="604" height="436" loading="lazy" decoding="async"></a>
-          <figcaption><strong>River, New Plymouth</strong></figcaption>
+          <div class="paint-frame"><img src="assets/img/paintings/lotus.jpg" alt="Lotus" width="566" height="401" loading="lazy" decoding="async"></div>
+          <figcaption><strong>Lotus</strong><span>Acrylic</span></figcaption>
         </figure>
         <figure class="paint-item">
-          <a class="paint-frame" href="assets/img/paintings/kid2.jpg"><img src="assets/img/paintings/kid2.jpg" alt="In the long grass" width="470" height="352" loading="lazy" decoding="async"></a>
-          <figcaption><strong>In the long grass</strong></figcaption>
+          <div class="paint-frame"><img src="assets/img/paintings/girl.jpg" alt="Girl in white" width="420" height="416" loading="lazy" decoding="async"></div>
+          <figcaption><strong>Girl in white</strong><span>Acrylic</span></figcaption>
         </figure>
         <figure class="paint-item">
-          <a class="paint-frame" href="assets/img/paintings/oldman.jpg"><img src="assets/img/paintings/oldman.jpg" alt="Portrait study" width="453" height="604" loading="lazy" decoding="async"></a>
-          <figcaption><strong>Portrait study</strong></figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-  <section class="paint-group" aria-labelledby="g-chin">
-    <div class="about-container">
-      <h2 class="paint-group-title" id="g-chin">Chinese ink</h2>
-      <div class="paint-grid">
-        <figure class="paint-item">
-          <a class="paint-frame" href="assets/img/paintings/monkey.jpg"><img src="assets/img/paintings/monkey.jpg" alt="Gibbon on a branch" width="720" height="960" loading="lazy" decoding="async"></a>
-          <figcaption><strong>Gibbon on a branch</strong></figcaption>
+          <div class="paint-frame"><img src="assets/img/paintings/poodle.jpg" alt="Poodle" width="544" height="418" loading="lazy" decoding="async"></div>
+          <figcaption><strong>Poodle</strong><span>Acrylic</span></figcaption>
         </figure>
         <figure class="paint-item">
-          <a class="paint-frame" href="assets/img/paintings/lotus2.jpg"><img src="assets/img/paintings/lotus2.jpg" alt="Lotus in ink" width="960" height="704" loading="lazy" decoding="async"></a>
-          <figcaption><strong>Lotus in ink</strong></figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-  <section class="paint-group" aria-labelledby="g-draw">
-    <div class="about-container">
-      <h2 class="paint-group-title" id="g-draw">Drawings</h2>
-      <div class="paint-grid">
-        <figure class="paint-item">
-          <a class="paint-frame" href="assets/img/paintings/sketch.jpg"><img src="assets/img/paintings/sketch.jpg" alt="Figure study I" width="430" height="640" loading="lazy" decoding="async"></a>
-          <figcaption><strong>Figure study I</strong></figcaption>
+          <div class="paint-frame"><img src="assets/img/paintings/lotus2.jpg" alt="Lotus in ink" width="960" height="704" loading="lazy" decoding="async"></div>
+          <figcaption><strong>Lotus in ink</strong><span>Chinese ink</span></figcaption>
         </figure>
         <figure class="paint-item">
-          <a class="paint-frame" href="assets/img/paintings/sketch2.jpg"><img src="assets/img/paintings/sketch2.jpg" alt="Figure study II" width="428" height="640" loading="lazy" decoding="async"></a>
-          <figcaption><strong>Figure study II</strong></figcaption>
+          <div class="paint-frame"><img src="assets/img/paintings/newplymouth.jpg" alt="River, New Plymouth" width="604" height="436" loading="lazy" decoding="async"></div>
+          <figcaption><strong>River, New Plymouth</strong><span>Acrylic</span></figcaption>
         </figure>
         <figure class="paint-item">
-          <a class="paint-frame" href="assets/img/paintings/sketch3.jpg"><img src="assets/img/paintings/sketch3.jpg" alt="Figure study III" width="461" height="635" loading="lazy" decoding="async"></a>
-          <figcaption><strong>Figure study III</strong></figcaption>
+          <div class="paint-frame"><img src="assets/img/paintings/kid2.jpg" alt="In the long grass" width="470" height="352" loading="lazy" decoding="async"></div>
+          <figcaption><strong>In the long grass</strong><span>Acrylic</span></figcaption>
         </figure>
-      </div>
+        <figure class="paint-item">
+          <div class="paint-frame"><img src="assets/img/paintings/sketch3.jpg" alt="Figure study III" width="461" height="635" loading="lazy" decoding="async"></div>
+          <figcaption><strong>Figure study III</strong><span>Pencil</span></figcaption>
+        </figure>
+        <figure class="paint-item">
+          <div class="paint-frame"><img src="assets/img/paintings/oldman.jpg" alt="Portrait study" width="453" height="604" loading="lazy" decoding="async"></div>
+          <figcaption><strong>Portrait study</strong><span>Oil</span></figcaption>
+        </figure>
     </div>
   </section>
 </main><!-- End #main -->
