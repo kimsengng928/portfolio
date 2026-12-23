@@ -1,250 +1,30 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Performance activities admin case study | Kim Seng Ng</title>
+<meta name="description" content="Redesigning a confusing admin workflow for creating performance activities as 20 releases, each delivering value to customers on its own.">
+<link rel="canonical" href="https://kimsengng928.github.io/portfolio/pa.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Kim Seng Ng · Product Designer">
+<meta property="og:title" content="Performance activities admin case study | Kim Seng Ng"><meta property="og:description" content="Redesigning a confusing admin workflow for creating performance activities as 20 releases, each delivering value to customers on its own.">
+<meta property="og:url" content="https://kimsengng928.github.io/portfolio/pa.html"><meta property="og:image" content="https://kimsengng928.github.io/portfolio/assets/img/pa.png">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"><link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet"><link href="assets/css/style.css" rel="stylesheet"><link href="assets/css/portfolio-redesign.css" rel="stylesheet"><link href="assets/css/case-study-story.css" rel="stylesheet">
+<style>
+:root{--ink:#172721;--green:#21694d;--muted:#52625b;--pale:#eef5ef;--coral:#f7e3dd}
+html{scroll-behavior:smooth}body.case-page{font-family:'Plus Jakarta Sans',sans-serif;color:var(--ink)}.ts-wrap{max-width:1120px;width:calc(100% - 44px);margin:auto}.ts-hero{background:#f7f9f5;padding:100px 0 90px}.ts-kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:var(--green)}.ts-hero h1{font-size:clamp(3.2rem,8vw,7.5rem);line-height:1.02;letter-spacing:-.075em;font-weight:800;max-width:950px;margin:20px 0 32px}.ts-hero h1 em{font-style:normal;color:var(--green)}.ts-lead{font-size:clamp(1.15rem,2.2vw,1.6rem);max-width:780px;line-height:1.6;color:var(--muted)}.ts-meta{display:flex;flex-wrap:wrap;gap:40px;border-top:1px solid #dce5dd;margin-top:65px;padding-top:28px}.ts-meta div{font-size:14px;font-weight:700}.ts-meta span{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.13em;color:var(--muted);margin-bottom:8px}.ts-nav{position:sticky;top:0;z-index:50;background:#ffffffed;border-bottom:1px solid #e4eae5;backdrop-filter:blur(10px)}.ts-nav .ts-wrap{display:flex;gap:28px;overflow-x:auto;white-space:nowrap;padding:16px 0}.ts-nav a{font-size:13px;font-weight:700;color:#496056;text-decoration:none}.ts-section{padding:105px 0;scroll-margin-top:55px}.ts-section h2{font-size:clamp(2rem,4.5vw,4rem);font-weight:800;letter-spacing:-.055em;line-height:1.13;margin:16px 0 26px}.ts-section p{font-size:17px;line-height:1.8;color:#4d5b54}.ts-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:65px}.ts-pale{background:var(--pale)}.ts-coral{background:var(--coral)}.ts-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}.ts-card{padding:30px;border:1px solid #dce7dd;border-radius:18px;background:#fff}.ts-card h3{font-size:20px;font-weight:800;margin:0 0 14px}.ts-card p{font-size:15px;margin:0}.ts-metric{font-size:clamp(4rem,8vw,7rem);font-weight:800;letter-spacing:-.08em;line-height:1}.ts-metric small{display:block;font-size:15px;letter-spacing:0;margin-top:14px;font-weight:700}.ts-stats{display:flex;align-items:center;gap:28px;flex-wrap:wrap}.ts-figure{margin:0}.ts-figure img{width:100%;display:block;border-radius:12px;box-shadow:0 18px 45px #183b2a18;border:1px solid #e1e9e3}.ts-figure figcaption{font-size:13px;color:#65746b;margin-top:12px}.ts-concepts{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:38px}.ts-concepts h3{font-size:19px;font-weight:800;margin-top:22px}.ts-concepts p{font-size:15px}.ts-concepts img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;object-position:center}.ts-callout{border-left:4px solid var(--green);padding:12px 0 12px 24px;font-size:22px;font-weight:700;line-height:1.5;margin:30px 0}.ts-tag{display:inline-block;background:#d8efdf;color:#175d3f;padding:8px 14px;border-radius:40px;font-size:12px;font-weight:800}.ts-dark{background:#182a22;color:#fff}.ts-dark h2,.ts-dark p{color:#fff}.ts-dark .ts-card{background:#294036;border-color:#496355;color:#fff}.ts-dark .ts-card p{color:#e1eee6}.ts-footer{padding:35px 0}.ts-footer a{color:var(--green);font-weight:700}@media(max-width:800px){.ts-hero{padding:65px 0}.ts-section{padding:70px 0}.ts-grid,.ts-cards,.ts-concepts{grid-template-columns:1fr}.ts-grid{gap:32px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.ts-workshop-intro{max-width:780px;margin-bottom:36px}.ts-workshop-figure{width:100%}.ts-workshop-figure img{width:100%;height:auto;object-fit:contain;box-shadow:none;border:0;border-radius:18px}.ts-workshop-figure figcaption{margin-top:16px}@media(max-width:800px){.ts-workshop-intro{margin-bottom:24px}}
+</style></head><body class="case-page">
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="collapse navbar-collapse custom-navmenu" id="main-navbar"><div class="container-fluid container-feed px-3 px-lg-4 py-3"><nav aria-label="Menu"><ul class="custom-menu"><li><a href="index.html">Home</a></li><li><a href="about.html">About Me</a></li></ul></nav></div></div>
+<header class="feed-header"><nav class="navbar navbar-light custom-navbar" aria-label="Site"><div class="container-fluid container-feed px-3 px-lg-4"><a class="navbar-brand" href="index.html">Kim Seng Ng</a><button type="button" class="burger" id="main-menu-toggle" data-bs-toggle="collapse" data-bs-target="#main-navbar" aria-controls="main-navbar" aria-expanded="false" aria-label="Open menu"><span class="visually-hidden">Menu</span><span aria-hidden="true"></span></button></div></nav></header>
+<main id="main">
+<section class="ts-hero"><div class="ts-wrap"><div class="ts-kicker">Product design case study · Totara Perform</div><h1>Making performance activities <em>easier</em> to set up.</h1><p class="ts-lead">Redesigning a confusing, click-heavy admin workflow as 20 releases, each one useful to customers on its own.</p><div class="ts-meta"><div><span>Role</span>Senior UX/UI Designer</div><div><span>Focus</span>Research · Concepts · UI · Prototyping · Testing · Spec</div><div><span>Collaborators</span>Product Manager · Engineering · Users</div><div><span>Outcome</span>5th release shipped; users report less confusion and a faster workflow</div></div></div></section>
+<nav class="ts-nav" aria-label="Case study navigation"><div class="ts-wrap"><a href="#challenge">Challenge</a><a href="#constraint">Constraint</a><a href="#approach">Approach</a><a href="#releases">20 releases</a><a href="#outcome">Outcome</a><a href="#reflection">Reflection</a></div></nav>
+<section class="ts-section " id="challenge"><div class="ts-wrap ts-grid"><div><div class="ts-kicker">01 / The challenge</div><h2>Too many steps, too many clicks.</h2><p>Customers told us that creating a performance activity felt confusing and cumbersome. They wanted an experience that kept the focus on their content, not the interface.</p><p>A simpler setup would make admins more efficient and lead to more performance activities being used, supporting the product goal of increasing Perform adoption by 40%.</p></div><figure class="ts-figure"><img src="assets/img/pa_1.png" alt="Performance activity creation screens" loading="lazy"><figcaption>Performance activity creation.</figcaption></figure></div></section>
+<section class="ts-section ts-coral" id="constraint"><div class="ts-wrap ts-grid"><div><div class="ts-kicker">02 / The constraint</div><h2>A big redesign, in a team whose priorities kept shifting.</h2><p>The redesign was large and complex, and priorities often changed, so the team sometimes had to pivot to other work. Each improvement had to be independent and releasable within four sprints.</p><div class="ts-callout">Every release had to leave customers better off, even if the next one was delayed.</div></div><figure class="ts-figure"><img src="assets/img/pa_3.png" alt="Annotated performance activity workflow" loading="lazy"><figcaption>Mapping the existing workflow.</figcaption></figure></div></section>
+<section class="ts-section ts-pale" id="approach"><div class="ts-wrap ts-grid"><div><div class="ts-kicker">03 / Approach</div><h2>Prototype early, test with users.</h2><p>I developed and tested prototypes with users to find usability issues early, so design decisions were based on evidence rather than assumptions.</p></div><figure class="ts-figure"><img src="assets/img/pa_2.png" alt="Performance activity interface" loading="lazy"><figcaption>Redesigned activity setup.</figcaption></figure></div></section>
+<section class="ts-section " id="releases"><div class="ts-wrap"><div class="ts-kicker">04 / Planning delivery</div><h2>20 releases, each valuable on its own.</h2><p>With engineering, I broke the design into 20 prioritised releases. Each one delivers value to customers on its own, not just progress for engineering, so we could pause and pivot when priorities changed without leaving customers with a half-finished experience.</p><div style="margin-top:40px"><figure class="ts-figure"><img src="assets/img/pa_5.png" alt="Detailed annotated performance activity workflow" loading="lazy"><figcaption>The design broken into releasable steps.</figcaption></figure></div></div></section>
+<section class="ts-section ts-pale" id="outcome"><div class="ts-wrap"><div class="ts-kicker">05 / Outcome</div><h2>Less confusion, a faster workflow.</h2><div class="ts-cards"><div class="ts-card"><h3>Shipping incrementally</h3><p>The fifth release has shipped, with the rest of the plan ready to deliver step by step.</p></div><div class="ts-card"><h3>Early results</h3><p>Users report less confusion, and the creation workflow is noticeably faster and more intuitive.</p></div><div class="ts-card"><h3>How success is measured</h3><p>Totara ships a major release once a year, and customers upgrade on their own schedules, so real usage data takes at least a year to arrive. Success before release is measured through usability testing and validation with customers and partners.</p></div></div><div style="margin-top:40px"><figure class="ts-figure"><img src="assets/img/pa_4.png" alt="Comparison of old and new performance activity experience" loading="lazy"><figcaption>Before and after.</figcaption></figure></div></div></section>
+<section class="ts-section ts-dark" id="reflection"><div class="ts-wrap"><div class="ts-kicker">06 / Reflection</div><h2>Design the delivery plan, not just the screens.</h2><div class="ts-cards"><div class="ts-card"><h3>Value in every slice</h3><p>Planning releases around customer value made the work resilient to changing priorities.</p></div><div class="ts-card"><h3>Close with engineering</h3><p>Breaking the design down together kept each release achievable within four sprints.</p></div><div class="ts-card"><h3>Test early</h3><p>Early prototypes caught usability issues before they were built.</p></div></div></div></section>
 
-<head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <meta name="theme-color" content="#ffffff">
-
-  <title>Performance activities admin case study | Kim Seng Ng</title>
-  <meta name="description" content="Redesigning how admins create performance activities in Totara Perform, broken into 20 prioritised releases that each stand alone.">
-  <link rel="canonical" href="https://kimsengng928.github.io/portfolio/pa.html">
-  <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Kim Seng Ng · Product Designer">
-  <meta property="og:title" content="Performance activities admin case study | Kim Seng Ng">
-  <meta property="og:description" content="Redesigning how admins create performance activities in Totara Perform, broken into 20 prioritised releases that each stand alone.">
-  <meta property="og:url" content="https://kimsengng928.github.io/portfolio/pa.html">
-  <meta property="og:image" content="https://kimsengng928.github.io/portfolio/assets/img/pa.png">
-  <meta name="twitter:card" content="summary_large_image">
-
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Template Main CSS File -->
-  <link href="assets/css/style.css" rel="stylesheet">
-  <link href="assets/css/portfolio-redesign.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: MyPortfolio
-  * Updated: Sep 18 2023 with Bootstrap v5.3.2
-  * Template URL: https://bootstrapmade.com/myportfolio-bootstrap-portfolio-website-template/
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
-<link href="assets/css/case-study-unified.css" rel="stylesheet">
-</head>
-
-<body class="case-page">
-  <a class="skip-link" href="#main">Skip to main content</a>
-
-  <div class="collapse navbar-collapse custom-navmenu" id="main-navbar">
-    <div class="container-fluid container-feed px-3 px-lg-4 py-2 py-md-5">
-      <div class="row align-items-start">
-        <div class="col-md-2">
-          <nav aria-label="Mobile menu">
-            <ul class="custom-menu">
-              <li><a href="index.html">Home</a></li>
-              <li><a href="about.html">About Me</a></li>
-            </ul>
-          </nav>
-        </div>
-        <div class="col-md-6 d-none d-md-block mr-auto" aria-hidden="true"></div>
-        <div class="col-md-4 d-none d-md-block">
-          <h3 class="h5">Contact</h3>
-          <p><a href="mailto:kimseng.ng@gmail.com">kimseng.ng@gmail.com</a></p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <header class="feed-header">
-    <nav class="navbar navbar-light custom-navbar" aria-label="Site">
-      <div class="container-fluid container-feed px-3 px-lg-4">
-        <a class="navbar-brand" href="index.html">Kim Seng Ng</a>
-        <button type="button" class="burger" id="main-menu-toggle" data-bs-toggle="collapse" data-bs-target="#main-navbar" aria-controls="main-navbar" aria-expanded="false" aria-label="Open menu">
-          <span class="visually-hidden">Menu</span>
-          <span aria-hidden="true"></span>
-        </button>
-      </div>
-    </nav>
-  </header>
-
-  <main id="main" class="case-content">
-
-    <section class="section">
-      <div class="container">
-        <div class="row mb-4 align-items-center">
-          <div class="col-md-6">
-            <p class="case-kicker">Product design case study · Totara Perform</p><h1>Improve admin performance activities creation workflow and UI to increase Perform adoption</h1><div class="case-summary case-summary--3" role="group" aria-label="Project at a glance"><div><span>Role</span>Senior UX/UI Designer, Totara</div><div><span>Worked with</span>Product Manager · Engineering · Users</div><div><span>Outcome</span>5th incremental release shipped; users report reduced confusion and a faster workflow</div></div>
-						<h3 class="h3">Project Summary</h3>
-<p>Customer feedback indicated that the user interface for creating a performance activity felt confusing and cumbersome, requiring too many steps and clicks. Users expressed a desire for a streamlined experience that keeps the focus on the content rather than the interface.</p>
-			<p>This project aimed to redesign the UI to be more intuitive, enabling users to create performance activities more quickly and effortlessly. By simplifying the process, we hope to improve user satisfaction and increase efficiency which will lead to the increase usage of performance activities. This aligns with the product’s strategy to increase Perform product adoption by 40%.</p>
-          </div>
-        </div>
-      </div>
-	  </section>
-
-	 <!--section start-->
-	<section class="section">
-      <div class="site-section pb-0">
-		<div class="container">
-          <div class="row align-items-stretch">
-            <div class="col-md-7">
-              <img src="assets/img/pa_1.png" alt="Performance activity creation screens" class="img-fluid">
-            </div>
-            <div class="col-md-5 ml-auto">
-              <div>
-                <h3 class="h3">My Role</h3>
-			<div class="mb-5">
-              <p>Main areas of responsibility:</p>
-				<ul class="list-unstyled list-line mb-5">
-              	  <li>Product research</li>
-                  <li>Concept ideation</li>
-                  <li>UI Design</li>
-                  <li>Prototyping</li>
-				  <li>Usability testing</li>
-				  <li>Design spec</li>
-                </ul>
-
-                </div>
-				
-              </div>
-            </div>
-          </div>
-        </div>
-		</section>
-	  <!--section end-->
-	  
-	  <!--section start-->
-	<section class="section">
-    <div class="site-section pb-0">
-        <div class="container">
-          <div class="row align-items-stretch">
-            <div class="col-md-7">
-              <img src="assets/img/pa_3.png" alt="Annotated performance activity workflow" class="img-fluid">
-            </div>
-            <div class="col-md-5 ml-auto">
-              <div>
-                <h3 class="h3">The Challenge</h3>
-			<div class="mb-5">
-              <p>Enhancing the UI for performance activity creation was a complex and time-intensive process. We needed to carefully plan incremental improvements that could each stand alone as valuable, user-centric updates. Priorities often shifted and the team had to pivot to other work, so every release had to leave customers better off, even if the next one was delayed.</p> 
-				  
-			  <p>Ensuring each improvement was independent and could be released within a four-sprint timeframe required meticulous prioritisation and agile adaptation. Balancing speed with thoughtful design choices was essential to deliver a streamlined experience without sacrificing quality.</p>
-
-                </div>               
-              </div>
-            </div>
-          </div>
-        </div>
-	  </div>
-    </section>
-	 <!--section end-->
-		
-	 <!--section start-->
-	<section class="section">
-    <div class="site-section pb-0">
-        <div class="container">
-          <div class="row align-items-stretch">
-            <div class="col-md-7">
-              <img src="assets/img/pa_2.png" alt="Performance activity interface" class="img-fluid">
-            </div>
-            <div class="col-md-5 ml-auto">
-              <div>
-                <h3 class="h3">The Solutions</h3>
-			<div class="mb-5">
-              <p>We developed and tested prototypes with users to gain early insights into usability issues, enabling us to make informed, user-centered design decisions. Additionally, we collaborated closely with engineering to break down the improvements into 20 prioritised, standalone versions, ensuring each could be delivered incrementally within the project timeline for maximum impact.</p>
-				
-				  
-			</div>               
-              </div>
-            </div>
-          </div>
-        </div>
-	  </div>
-    </section>
-	 <!--section end-->
-		
-	 <!--section start-->
-	<section class="section">
-    <div class="site-section pb-0">
-        <div class="container">
-          <div class="row align-items-stretch">
-            <div class="col-md-7">
-              <img src="assets/img/pa_4.png" alt="Comparison of old and new performance activity experience" class="img-fluid">
-            </div>
-            <div class="col-md-5 ml-auto">
-              <div>
-                <h3 class="h3">The Result</h3>
-			<div class="mb-5">
-              <p>We recently implemented the fifth incremental release and have already seen significant improvements: users report reduced confusion, and the creation workflow is noticeably faster and more intuitive.</p>
-				  
-				  
-			</div>               
-              </div>
-            </div>
-          </div>
-        </div>
-	  </div>
-    </section>
-	 <!--section end-->
-		
-    <!--section start-->
-	<section class="section">
-    <div class="site-section pb-0">
-        <div class="container">
-          <div class="row align-items-stretch">
-			 <div>
-                <h3 class="h3">20 releasable steps</h3>
-				<div class="mb-5">
-              	<p>Worked with engineering to break the design into 20 prioritised releases. Each one delivers value to customers on its own, not just progress for engineering, so we could pause and pivot when priorities changed without leaving customers with a half-finished experience.</p> 
-				<img src="assets/img/pa_5.png" alt="Detailed annotated performance activity workflow" class="img-fluid">
-                </div>   
-              </div>
-
-          </div>
-        </div>
-	  </div>
-    </section>
-	 <!--section end-->
-			
-	 
-
-</main><!-- End #main -->
-
-  <!-- ======= Footer =======-->
-  <footer class="footer" role="contentinfo">
-    <div class="container-fluid container-feed px-3 px-lg-4 py-3">
-      <div class="row case-footer-nav">
-        <div class="col-md-5"><a href="filter_bar.html">← Previous: Filter bar component</a></div>
-        <div class="col-md-2 text-md-center"><a href="all-work.html">All work</a></div>
-        <div class="col-md-5 text-md-end"><a href="optus.html">Next: Optus retail onboarding modules →</a></div>
-      </div>
-    </div>
-  </footer>
-
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center" aria-label="Back to top"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-
-  <!-- Template Main JS File -->
-  <script src="assets/js/main.js"></script>
-
-</body>
-
-</html>
+</main><footer class="ts-footer"><div class="ts-wrap" style="display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap"><span></span><a href="all-work.html">All work</a><a href="filter_bar.html">Next: Filter bar component →</a></div></footer>
+<a href="#" class="back-to-top d-flex align-items-center justify-content-center" aria-label="Back to top"><i class="bi bi-arrow-up-short"></i></a>
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script><script src="assets/js/main.js"></script></body></html>

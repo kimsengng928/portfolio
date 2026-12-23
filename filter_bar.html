@@ -1,271 +1,30 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Filter bar component case study | Kim Seng Ng</title>
+<meta name="description" content="Rebuilding Totara's core filter bar component to support unlimited filters, saving employees 64% of their time.">
+<link rel="canonical" href="https://kimsengng928.github.io/portfolio/filter_bar.html">
+<meta property="og:type" content="article"><meta property="og:site_name" content="Kim Seng Ng · Product Designer">
+<meta property="og:title" content="Filter bar component case study | Kim Seng Ng"><meta property="og:description" content="Rebuilding Totara's core filter bar component to support unlimited filters, saving employees 64% of their time.">
+<meta property="og:url" content="https://kimsengng928.github.io/portfolio/filter_bar.html"><meta property="og:image" content="https://kimsengng928.github.io/portfolio/assets/img/filter_bar.png">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet"><link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet"><link href="assets/css/style.css" rel="stylesheet"><link href="assets/css/portfolio-redesign.css" rel="stylesheet"><link href="assets/css/case-study-story.css" rel="stylesheet">
+<style>
+:root{--ink:#172721;--green:#21694d;--muted:#52625b;--pale:#eef5ef;--coral:#f7e3dd}
+html{scroll-behavior:smooth}body.case-page{font-family:'Plus Jakarta Sans',sans-serif;color:var(--ink)}.ts-wrap{max-width:1120px;width:calc(100% - 44px);margin:auto}.ts-hero{background:#f7f9f5;padding:100px 0 90px}.ts-kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:800;color:var(--green)}.ts-hero h1{font-size:clamp(3.2rem,8vw,7.5rem);line-height:1.02;letter-spacing:-.075em;font-weight:800;max-width:950px;margin:20px 0 32px}.ts-hero h1 em{font-style:normal;color:var(--green)}.ts-lead{font-size:clamp(1.15rem,2.2vw,1.6rem);max-width:780px;line-height:1.6;color:var(--muted)}.ts-meta{display:flex;flex-wrap:wrap;gap:40px;border-top:1px solid #dce5dd;margin-top:65px;padding-top:28px}.ts-meta div{font-size:14px;font-weight:700}.ts-meta span{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.13em;color:var(--muted);margin-bottom:8px}.ts-nav{position:sticky;top:0;z-index:50;background:#ffffffed;border-bottom:1px solid #e4eae5;backdrop-filter:blur(10px)}.ts-nav .ts-wrap{display:flex;gap:28px;overflow-x:auto;white-space:nowrap;padding:16px 0}.ts-nav a{font-size:13px;font-weight:700;color:#496056;text-decoration:none}.ts-section{padding:105px 0;scroll-margin-top:55px}.ts-section h2{font-size:clamp(2rem,4.5vw,4rem);font-weight:800;letter-spacing:-.055em;line-height:1.13;margin:16px 0 26px}.ts-section p{font-size:17px;line-height:1.8;color:#4d5b54}.ts-grid{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:65px}.ts-pale{background:var(--pale)}.ts-coral{background:var(--coral)}.ts-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}.ts-card{padding:30px;border:1px solid #dce7dd;border-radius:18px;background:#fff}.ts-card h3{font-size:20px;font-weight:800;margin:0 0 14px}.ts-card p{font-size:15px;margin:0}.ts-metric{font-size:clamp(4rem,8vw,7rem);font-weight:800;letter-spacing:-.08em;line-height:1}.ts-metric small{display:block;font-size:15px;letter-spacing:0;margin-top:14px;font-weight:700}.ts-stats{display:flex;align-items:center;gap:28px;flex-wrap:wrap}.ts-figure{margin:0}.ts-figure img{width:100%;display:block;border-radius:12px;box-shadow:0 18px 45px #183b2a18;border:1px solid #e1e9e3}.ts-figure figcaption{font-size:13px;color:#65746b;margin-top:12px}.ts-concepts{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:38px}.ts-concepts h3{font-size:19px;font-weight:800;margin-top:22px}.ts-concepts p{font-size:15px}.ts-concepts img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;object-position:center}.ts-callout{border-left:4px solid var(--green);padding:12px 0 12px 24px;font-size:22px;font-weight:700;line-height:1.5;margin:30px 0}.ts-tag{display:inline-block;background:#d8efdf;color:#175d3f;padding:8px 14px;border-radius:40px;font-size:12px;font-weight:800}.ts-dark{background:#182a22;color:#fff}.ts-dark h2,.ts-dark p{color:#fff}.ts-dark .ts-card{background:#294036;border-color:#496355;color:#fff}.ts-dark .ts-card p{color:#e1eee6}.ts-footer{padding:35px 0}.ts-footer a{color:var(--green);font-weight:700}@media(max-width:800px){.ts-hero{padding:65px 0}.ts-section{padding:70px 0}.ts-grid,.ts-cards,.ts-concepts{grid-template-columns:1fr}.ts-grid{gap:32px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.ts-workshop-intro{max-width:780px;margin-bottom:36px}.ts-workshop-figure{width:100%}.ts-workshop-figure img{width:100%;height:auto;object-fit:contain;box-shadow:none;border:0;border-radius:18px}.ts-workshop-figure figcaption{margin-top:16px}@media(max-width:800px){.ts-workshop-intro{margin-bottom:24px}}
+</style></head><body class="case-page">
+<a class="skip-link" href="#main">Skip to main content</a>
+<div class="collapse navbar-collapse custom-navmenu" id="main-navbar"><div class="container-fluid container-feed px-3 px-lg-4 py-3"><nav aria-label="Menu"><ul class="custom-menu"><li><a href="index.html">Home</a></li><li><a href="about.html">About Me</a></li></ul></nav></div></div>
+<header class="feed-header"><nav class="navbar navbar-light custom-navbar" aria-label="Site"><div class="container-fluid container-feed px-3 px-lg-4"><a class="navbar-brand" href="index.html">Kim Seng Ng</a><button type="button" class="burger" id="main-menu-toggle" data-bs-toggle="collapse" data-bs-target="#main-navbar" aria-controls="main-navbar" aria-expanded="false" aria-label="Open menu"><span class="visually-hidden">Menu</span><span aria-hidden="true"></span></button></div></nav></header>
+<main id="main">
+<section class="ts-hero"><div class="ts-wrap"><div class="ts-kicker">Design system case study · Totara</div><h1>A filter bar that <em>scales</em>.</h1><p class="ts-lead">Rebuilding a core design system component that only allowed three filters into one that supports unlimited filters, across every product.</p><div class="ts-meta"><div><span>Role</span>Senior UX/UI Designer</div><div><span>Focus</span>Component research · Concepts · UI · Prototyping · Spec</div><div><span>Collaborators</span>Stakeholders · Engineering</div><div><span>Outcome</span>64% faster for employees; unlimited filters</div></div></div></section>
+<nav class="ts-nav" aria-label="Case study navigation"><div class="ts-wrap"><a href="#challenge">Challenge</a><a href="#research">Research</a><a href="#approach">Approach</a><a href="#spec">Spec</a><a href="#outcome">Outcome</a><a href="#reflection">Reflection</a></div></nav>
+<section class="ts-section " id="challenge"><div class="ts-wrap ts-grid"><div><div class="ts-kicker">01 / The challenge</div><h2>Three filters weren't enough.</h2><p>Our filter bar component only supported three filters, which limited what users could do across all our products. It also needed to stay fast when handling many filters or loading large amounts of data, which could be slow and expensive.</p></div><figure class="ts-figure"><img src="assets/img/f_1.png" alt="The filter bar component" loading="lazy"><figcaption>The filter bar component.</figcaption></figure></div></section>
+<section class="ts-section ts-pale" id="research"><div class="ts-wrap ts-grid"><div><div class="ts-kicker">02 / Research</div><h2>Learning from established patterns.</h2><p>I ran competitive research to understand best practices, common patterns and what users expect from filtering.</p></div><figure class="ts-figure"><img src="assets/img/f_6.png" alt="Competitive research of filter patterns" loading="lazy"><figcaption>Competitive research.</figcaption></figure></div></section>
+<section class="ts-section " id="approach"><div class="ts-wrap ts-grid"><div><div class="ts-kicker">03 / Approach</div><h2>Validate early, release in two steps.</h2><p>I generated several ideas from the research and gathered early feedback from stakeholders, which reduced the risk of major changes later.</p><p>Because of time constraints, we split the component into two releasable versions, so the first could support our priority feature work straight away.</p></div><figure class="ts-figure"><img src="assets/img/f_4.png" alt="Filter bar concepts" loading="lazy"><figcaption>Concepts and iterations.</figcaption></figure></div></section>
+<section class="ts-section ts-pale" id="spec"><div class="ts-wrap ts-grid"><div><div class="ts-kicker">04 / Delivery</div><h2>Specified for every state and context.</h2><p>The detailed design spec covered all component states and showed how it fits into different areas of our products, on desktop and mobile.</p></div><figure class="ts-figure"><img src="assets/img/f_5.png" alt="Detailed design spec for the filter bar" loading="lazy"><figcaption>Design spec.</figcaption></figure></div></section>
+<section class="ts-section " id="outcome"><div class="ts-wrap"><div class="ts-kicker">05 / Outcome</div><h2>64% faster, with unlimited filters.</h2><div class="ts-cards"><div class="ts-card"><h3>64% time saving</h3><p>Employees save 64% of their time compared with the old version.</p></div><div class="ts-card"><h3>Unlimited filters</h3><p>The component now supports any number of filters, making it far more flexible across desktop and mobile.</p></div><div class="ts-card"><h3>Reusable everywhere</h3><p>As a design system component, the improvement benefits every product that uses it.</p></div></div><div style="margin-top:40px"><figure class="ts-figure"><img src="assets/img/f_3.png" alt="Improved filter bar in use" loading="lazy"><figcaption>The improved filter bar.</figcaption></figure></div></div></section>
+<section class="ts-section ts-dark" id="reflection"><div class="ts-wrap"><div class="ts-kicker">06 / Reflection</div><h2>Small components, big reach.</h2><div class="ts-cards"><div class="ts-card"><h3>Design for scale</h3><p>Planning for many filters and large data sets from the start avoided performance problems later.</p></div><div class="ts-card"><h3>Ship what's needed first</h3><p>Two releases let priority work move ahead without waiting for everything.</p></div><div class="ts-card"><h3>Align early</h3><p>Stakeholder feedback on early concepts kept revisions small.</p></div></div></div></section>
 
-<head>
-  <meta charset="utf-8">
-  <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <meta name="theme-color" content="#ffffff">
-
-  <title>Filter bar component case study | Kim Seng Ng</title>
-  <meta name="description" content="Making a core design system filter bar flexible and scalable: unlimited filters and a 64% time saving compared with the old version.">
-  <link rel="canonical" href="https://kimsengng928.github.io/portfolio/filter_bar.html">
-  <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Kim Seng Ng · Product Designer">
-  <meta property="og:title" content="Filter bar component case study | Kim Seng Ng">
-  <meta property="og:description" content="Making a core design system filter bar flexible and scalable: unlimited filters and a 64% time saving compared with the old version.">
-  <meta property="og:url" content="https://kimsengng928.github.io/portfolio/filter_bar.html">
-  <meta property="og:image" content="https://kimsengng928.github.io/portfolio/assets/img/filter_bar.png">
-  <meta name="twitter:card" content="summary_large_image">
-
-  <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
-
-  <!-- Vendor CSS Files -->
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-
-  <!-- Template Main CSS File -->
-  <link href="assets/css/style.css" rel="stylesheet">
-  <link href="assets/css/portfolio-redesign.css" rel="stylesheet">
-
-  <!-- =======================================================
-  * Template Name: MyPortfolio
-  * Updated: Sep 18 2023 with Bootstrap v5.3.2
-  * Template URL: https://bootstrapmade.com/myportfolio-bootstrap-portfolio-website-template/
-  * Author: BootstrapMade.com
-  * License: https://bootstrapmade.com/license/
-  ======================================================== -->
-  <link href="assets/css/case-study-unified.css" rel="stylesheet">
-</head>
-
-<body class="case-page">
-  <a class="skip-link" href="#main">Skip to main content</a>
-
-  <div class="collapse navbar-collapse custom-navmenu" id="main-navbar">
-    <div class="container-fluid container-feed px-3 px-lg-4 py-2 py-md-5">
-      <div class="row align-items-start">
-        <div class="col-md-2">
-          <nav aria-label="Mobile menu">
-            <ul class="custom-menu">
-              <li><a href="index.html">Home</a></li>
-              <li><a href="about.html">About Me</a></li>
-            </ul>
-          </nav>
-        </div>
-        <div class="col-md-6 d-none d-md-block mr-auto" aria-hidden="true"></div>
-        <div class="col-md-4 d-none d-md-block">
-          <h3 class="h5">Contact</h3>
-          <p><a href="mailto:kimseng.ng@gmail.com">kimseng.ng@gmail.com</a></p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <header class="feed-header">
-    <nav class="navbar navbar-light custom-navbar" aria-label="Site">
-      <div class="container-fluid container-feed px-3 px-lg-4">
-        <a class="navbar-brand" href="index.html">Kim Seng Ng</a>
-        <button type="button" class="burger" id="main-menu-toggle" data-bs-toggle="collapse" data-bs-target="#main-navbar" aria-controls="main-navbar" aria-expanded="false" aria-label="Open menu">
-          <span class="visually-hidden">Menu</span>
-          <span aria-hidden="true"></span>
-        </button>
-      </div>
-    </nav>
-  </header>
-
-  <main id="main" class="case-content">
-
-    <section class="section">
-      <div class="container">
-        <div class="row mb-4 align-items-center">
-          <div class="col-md-6">
-            <p class="case-kicker">Design system case study · Totara</p><h1>Enhancing core filter bar component flexibility and scalability</h1><div class="case-summary case-summary--3" role="group" aria-label="Project at a glance"><div><span>Role</span>Senior UX/UI Designer, Totara</div><div><span>Worked with</span>Stakeholders · Engineering</div><div><span>Outcome</span>Saves employees 64% time vs the old version; supports unlimited filters</div></div>
-						<h3 class="h3">Project Summary</h3>
-<p>The purpose of this project is to address the limitation of our filter bar component, which only accommodates three filters.</p>
-			<p>The existing component's lack of flexibility and scalability hinders its effectiveness in meeting user needs. With this project, we will improve the component's usability and expand its capabilities so that it can support a greater number of filters, enhancing the overall user experience across all the products.&nbsp;</p>
-          </div>
-        </div>
-      </div>
-	  </section>
-
-	 <!--section start-->
-	<section class="section">
-      <div class="site-section pb-0">
-		<div class="container">
-          <div class="row align-items-stretch">
-            <div class="col-md-7">
-              <img src="assets/img/f_1.png" alt="Image" class="img-fluid">
-            </div>
-            <div class="col-md-5 ml-auto">
-              <div>
-                <h3 class="h3">My Role</h3>
-			<div class="mb-5">
-              <p>Main areas of responsibility:</p>
-				<ul class="list-unstyled list-line mb-5">
-              	  <li>Component research</li>
-                  <li>Concept ideation</li>
-                  <li>UI Design</li>
-                  <li>Prototyping</li>
-				  <li>Design spec</li>
-                </ul>
-
-                </div>
-				
-              </div>
-            </div>
-          </div>
-        </div>
-		</section>
-	  <!--section end-->
-	  
-	  <!--section start-->
-	<section class="section">
-    <div class="site-section pb-0">
-        <div class="container">
-          <div class="row align-items-stretch">
-            <div class="col-md-7">
-              <img src="assets/img/f_4.png" alt="Image" class="img-fluid">
-            </div>
-            <div class="col-md-5 ml-auto">
-              <div>
-                <h3 class="h3">The Challenge</h3>
-			<div class="mb-5">
-              <p>Optimising the performance of the filter bar component to ensure smooth functionality, particularly when handling a large number of filters or when there is a need to load a large amount of data that could be expensive and slow.</p> 
-				  
-			  <p>Due to the time constraint, we had to divide the design into multiple releasable versions, enabling us to use the first version for our priority feature work.</p>
-
-                </div>               
-              </div>
-            </div>
-          </div>
-        </div>
-	  </div>
-    </section>
-	 <!--section end-->
-		
-	 <!--section start-->
-	<section class="section">
-    <div class="site-section pb-0">
-        <div class="container">
-          <div class="row align-items-stretch">
-            <div class="col-md-7">
-              <img src="assets/img/f_3.png" alt="Image" class="img-fluid">
-            </div>
-            <div class="col-md-5 ml-auto">
-              <div>
-                <h3 class="h3">The Solutions</h3>
-			<div class="mb-5">
-              <p>We generated multiple ideas based on research findings and gathered early feedback from stakeholders to refine and validate the concepts. This approach ensured that we aligned with user needs and stakeholder expectations from the outset, minimising the risk of major revisions later in the process.</p>
-
-			  <p>Additionally, we decomposed the component into two releasable versions, allowing us to prioritise and deliver essential features within the project timeframe. This strategy ensured we could meet immediate needs while providing flexibility for continuous improvement and future enhancements.</p>
-				
-				  
-			</div>               
-              </div>
-            </div>
-          </div>
-        </div>
-	  </div>
-    </section>
-	 <!--section end-->
-		
-	 <!--section start-->
-	<section class="section">
-    <div class="site-section pb-0">
-        <div class="container">
-          <div class="row align-items-stretch">
-            <div class="col-md-7">
-              <img src="assets/img/f_4.png" alt="Image" class="img-fluid">
-            </div>
-            <div class="col-md-5 ml-auto">
-              <div>
-                <h3 class="h3">The Result</h3>
-			<div class="mb-5">
-              <p>The improved filter bar component has significantly enhanced efficiency, saving employees time by 64% compared to the old version. Furthermore, it now supports unlimited filters, greatly increasing its flexibility and usability across desktop and mobile platforms.</p>
-				  
-				  
-			</div>               
-              </div>
-            </div>
-          </div>
-        </div>
-	  </div>
-    </section>
-	 <!--section end-->
-		
-    <!--section start-->
-	<section class="section">
-    <div class="site-section pb-0">
-        <div class="container">
-          <div class="row align-items-stretch">
-			 <div>
-                <h3 class="h3">Research</h3>
-				<div class="mb-5">
-              	<p>Conducted competitive research helps understand best practices, identify common patterns, and meet user expectations.</p> 
-				<img src="assets/img/f_6.png" alt="Image" class="img-fluid">
-                </div>   
-              </div>
-
-          </div>
-        </div>
-	  </div>
-    </section>
-	 <!--section end-->
-		
-		
-	<!--section start-->
-	<section class="section">
-    <div class="site-section pb-0">
-        <div class="container">
-          <div class="row align-items-stretch">
-			 <div>
-                <h3 class="h3">Detailed Design Spec</h3>
-				<div class="mb-5">
-              	<p>Created detailed design spec for the developer, covering various states and ensuring it fits seamlessly into different areas of our products.<a href="https://drive.google.com/file/d/1K8tQTW6Df9LnaXsgpUMERwQUtTCcBiby/view?usp=sharing" target="_blank">&nbsp;</a> </p> 
-				<img src="assets/img/f_5.png" alt="Image" class="img-fluid">
-               </div>   
-            </div>
-
-          </div>
-        </div>
-	  </div>
-    </section>
-	 <!--section end-->
-	
-	 
-
-</main><!-- End #main -->
-
-  <!-- ======= Footer =======-->
-  <footer class="footer" role="contentinfo">
-    <div class="container-fluid container-feed px-3 px-lg-4 py-3">
-      <div class="row case-footer-nav">
-        <div class="col-md-5"><a href="performance_overview.html">← Previous: Performance overview</a></div>
-        <div class="col-md-2 text-md-center"><a href="all-work.html">All work</a></div>
-        <div class="col-md-5 text-md-end"><a href="pa.html">Next: Performance activities admin experience →</a></div>
-      </div>
-    </div>
-  </footer>
-
-  <a href="#" class="back-to-top d-flex align-items-center justify-content-center" aria-label="Back to top"><i class="bi bi-arrow-up-short"></i></a>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-
-  <!-- Template Main JS File -->
-  <script src="assets/js/main.js"></script>
-
-</body>
-
-</html>
+</main><footer class="ts-footer"><div class="ts-wrap" style="display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap"><span></span><a href="all-work.html">All work</a><a href="subs_portal.html">Next: Subscription portal →</a></div></footer>
+<a href="#" class="back-to-top d-flex align-items-center justify-content-center" aria-label="Back to top"><i class="bi bi-arrow-up-short"></i></a>
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script><script src="assets/js/main.js"></script></body></html>
