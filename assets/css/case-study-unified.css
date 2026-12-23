@@ -47,3 +47,7 @@ body.case-page .case-summary--3{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:991px){body.case-page .case-summary--3{grid-template-columns:1fr}body.case-page .case-summary--3>div{border-right:0;border-bottom:1px solid var(--case-line)}body.case-page .case-summary--3>div:last-child{border-bottom:0}}
 body.case-page .case-content>section:first-child h1{font-size:clamp(2.2rem,4.6vw,4.2rem);line-height:1.1;letter-spacing:-.055em}
 @media(max-width:767px){body.case-page .case-content>section:first-child h1{font-size:clamp(1.9rem,8vw,2.5rem)}}
+
+/* Match client project section headings to the product case studies: sentence case, same weight and spacing */
+body.case-page .case-content>section:first-child h3{text-transform:none;font-size:clamp(1.65rem,3vw,2.75rem);font-weight:800;letter-spacing:-.05em;line-height:1.2;color:var(--case-ink);margin:40px 0 20px}
+body.case-page .case-content>section h3.h3,body.case-page .case-content>section h3:not(.h5){letter-spacing:-.05em}
