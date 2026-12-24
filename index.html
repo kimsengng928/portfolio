@@ -52,6 +52,8 @@
     .scope-stats li span{display:block;margin-top:10px;font-size:14px;line-height:1.5;color:#56665e}
     @media(max-width:850px){.scope-stats{grid-template-columns:1fr}.scope-stats__group--career{padding-right:0;margin-right:0;border-right:0;border-bottom:1px solid #d7e3da}.scope-stats li{padding-bottom:20px}}
     @media(max-width:600px){.scope-stats__group--totara ul{--cols:1}.scope-stats li{display:grid;grid-template-columns:96px minmax(0,1fr);align-items:center;gap:16px;padding:14px 0;margin-right:0;border-right:0;border-bottom:1px solid #e6eee8}.scope-stats li:last-child{border-bottom:0}.scope-stats li span{margin-top:0}.scope-stats strong{font-size:2.2rem}}
+    #portfolio-grid .shot-tile{display:flex}#portfolio-grid .shot-card{width:100%}
+    @media(max-width:767px){#portfolio-grid .shot-tile:last-child{width:100%}}
     .shot-card__outcome{flex-basis:100%;margin:2px 0 0;font-size:13px;line-height:1.45;color:#56665e;font-weight:500}
     .home-quote{margin:clamp(10px,3vw,30px) 0 clamp(60px,8vw,110px);padding:clamp(28px,4vw,56px);background:#eef5ef;border:1px solid #d7e3da;border-radius:24px}
     .home-quote blockquote{margin:0}
@@ -151,6 +153,42 @@
         </header>
 
         <div id="portfolio-grid" class="row g-3 g-md-4 feed-grid">
+          <div class="item web shot-tile shot-tile--lead col-12 col-md-6">
+            <article class="shot-card">
+              <a href="access_control.html" class="item-wrap shot-card__link">
+                <div class="shot-card__media">
+                  <img class="img-fluid" src="assets/img/access_control_cover.png" alt="Assign role dialog showing where a role applies across a partner and its sub-partners." width="800" height="600" loading="lazy" decoding="async">
+                  <div class="shot-card__hover" aria-hidden="true">
+                    <span class="shot-card__hover-title">Cloud Console access control</span>
+                    <span class="shot-card__hover-type">UX/UI · Designed with AI</span>
+                  </div>
+                </div>
+                <div class="shot-card__meta work-info">
+                  <h3 class="shot-card__title">Cloud Console access control</h3>
+                  <span class="shot-card__badge">UX/UI · Designed with AI</span>
+                  <p class="shot-card__outcome">Clear roles across partners and sub-partners, in development when I left Totara</p>
+                </div>
+              </a>
+            </article>
+          </div>
+          <div class="item web shot-tile shot-tile--lead col-12 col-md-6">
+            <article class="shot-card">
+              <a href="orggoals.html" class="item-wrap shot-card__link">
+                <div class="shot-card__media">
+                  <img class="img-fluid" src="assets/img/orggoals_cover.png" alt="OrgGoals goal alignment view linking organisation goals to team goals." width="800" height="600" loading="lazy" decoding="async">
+                  <div class="shot-card__hover" aria-hidden="true">
+                    <span class="shot-card__hover-title">OrgGoals</span>
+                    <span class="shot-card__hover-type">AI prototyping</span>
+                  </div>
+                </div>
+                <div class="shot-card__meta work-info">
+                  <h3 class="shot-card__title">OrgGoals</h3>
+                  <span class="shot-card__badge">AI prototyping</span>
+                  <p class="shot-card__outcome">Working prototypes for three roles, built in a day with AI</p>
+                </div>
+              </a>
+            </article>
+          </div>
           <div class="item web shot-tile col-6 col-md-4 col-lg-3">
             <article class="shot-card">
               <a href="totara_design_system.html" class="item-wrap shot-card__link">
@@ -165,24 +203,6 @@
                   <h3 class="shot-card__title">TUI design system</h3>
                   <span class="shot-card__badge">Design system</span>
                   <p class="shot-card__outcome">41 components on shared tokens, ready for AI</p>
-                </div>
-              </a>
-            </article>
-          </div>
-          <div class="item web shot-tile col-6 col-md-4 col-lg-3">
-            <article class="shot-card">
-              <a href="orggoals.html" class="item-wrap shot-card__link">
-                <div class="shot-card__media">
-                  <img class="img-fluid" src="assets/img/orggoals_cover.png" alt="OrgGoals goal alignment view linking organisation goals to team goals." width="800" height="600" loading="lazy" decoding="async">
-                  <div class="shot-card__hover" aria-hidden="true">
-                    <span class="shot-card__hover-title">OrgGoals</span>
-                    <span class="shot-card__hover-type">AI prototyping</span>
-                  </div>
-                </div>
-                <div class="shot-card__meta work-info">
-                  <h3 class="shot-card__title">OrgGoals</h3>
-                  <span class="shot-card__badge">AI prototyping</span>
-                  <p class="shot-card__outcome">Working prototypes for three roles, built in a day with AI</p>
                 </div>
               </a>
             </article>
@@ -249,7 +269,6 @@
   <a href="#" class="back-to-top d-flex align-items-center justify-content-center" aria-label="Back to top"><i class="bi bi-arrow-up-short" aria-hidden="true"></i></a>
 
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
   <script src="assets/js/main.js"></script>
 </body>
 
